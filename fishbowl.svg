@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 412 214" width="412" height="214">
+  <title>ASCII fishbowl</title>
+  <desc>Two fish swim past rising bubbles and seaweed inside an outline drawn with ASCII characters.</desc>
+  <style>
+    text { font: 16px monospace; white-space: pre; }
+    .teal text, .amber text { font-weight: bold; }
+    .glass { fill: #677a90; }
+    .weed { fill: #33785f; }
+    .bubble { fill: #527e95; opacity: .65; animation: rise 5s linear infinite; }
+    .teal { fill: #147b82; animation: swim-right 13s ease-in-out infinite; }
+    .amber { fill: #a65c2e; animation: swim-left 16s ease-in-out infinite; }
+    .turn-right { animation: turn-right 13s steps(1, end) infinite; }
+    .turn-left { transform: scaleX(-1); animation: turn-left 16s steps(1, end) infinite; }
+
+    @keyframes swim-right {
+      0%, 100% { transform: translate(0, 0); }
+      25% { transform: translate(77px, -9px); }
+      50% { transform: translate(154px, 0); }
+      75% { transform: translate(77px, 5px); }
+    }
+    @keyframes swim-left {
+      0%, 100% { transform: translate(0, 0); }
+      25% { transform: translate(-77px, 7px); }
+      50% { transform: translate(-154px, 0); }
+      75% { transform: translate(-77px, -6px); }
+    }
+    @keyframes turn-right {
+      0%, 100% { transform: scaleX(1); }
+      50% { transform: scaleX(-1); }
+    }
+    @keyframes turn-left {
+      0%, 100% { transform: scaleX(-1); }
+      50% { transform: scaleX(1); }
+    }
+    @keyframes rise {
+      0% { transform: translate(0, 12px); opacity: 0; }
+      25%, 65% { opacity: .8; }
+      100% { transform: translate(5px, -38px); opacity: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .teal, .amber, .turn-right, .turn-left, .bubble { animation: none; }
+    }
+  </style>
+
+  <g class="glass" text-anchor="middle" xml:space="preserve">
+    <text x="206" y="23">.-----------------------.</text>
+    <text x="206" y="38">'-----------------------'</text>
+    <text x="206" y="53">.'                         '.</text>
+    <text x="206" y="68">/                               \</text>
+    <text x="206" y="83">/                                 \</text>
+    <text x="206" y="98">|                                   |</text>
+    <text x="206" y="113">|                                   |</text>
+    <text x="206" y="128">|                                   |</text>
+    <text x="206" y="143">\                                 /</text>
+    <text x="206" y="158">\                               /</text>
+    <text x="206" y="173">'.                         .'</text>
+    <text x="206" y="188">'-.___________________.-'</text>
+  </g>
+
+  <g class="weed">
+    <text x="111" y="133">)</text>
+    <text x="102" y="148">( (</text>
+    <text x="102" y="163">|/</text>
+    <text x="102" y="178">|</text>
+    <text x="297" y="118">(</text>
+    <text x="287" y="133">( )</text>
+    <text x="287" y="148">\ |</text>
+    <text x="297" y="163">\|</text>
+    <text x="307" y="178">|</text>
+  </g>
+  <text class="glass" x="206" y="178" text-anchor="middle" xml:space="preserve">.     ..    .</text>
+
+  <text class="bubble" x="69" y="115" style="animation-delay: -1.1s">o</text>
+  <text class="bubble" x="79" y="129" style="animation-delay: -2.7s">.</text>
+  <text class="bubble" x="328" y="112" style="animation-delay: -3.3s">O</text>
+  <text class="bubble" x="338" y="130" style="animation-delay: -.9s">.</text>
+
+  <g transform="translate(126 85)">
+    <g class="teal"><text class="turn-right" text-anchor="middle">&gt;&lt;(((o&gt;</text></g>
+  </g>
+  <g transform="translate(262 111)">
+    <g class="amber"><text class="turn-left" transform="scale(-1 1)" text-anchor="middle">&gt;&lt;(o&gt;</text></g>
+  </g>
+</svg>
