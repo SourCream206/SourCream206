@@ -3,7 +3,7 @@
   <p>Computer Engineering at Toronto Metropolitan University (TMU)</p>
   <img src="./fishbowl.svg" alt="Two ASCII fish swimming in a bowl with seaweed and bubbles" width="360">
   <p>
-    <strong>Some curent projects</strong><br>
+    <strong>Some current projects</strong><br>
     <a href="https://github.com/SourCream206/omniNote">omniNote</a> &middot;
     <a href="https://github.com/SourCream206/rv32i-fpga-npu">fpga NPU</a>
   </p>
